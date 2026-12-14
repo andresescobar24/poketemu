@@ -1,0 +1,199 @@
+.pantalla{
+    width: 90vw;
+    min-height:  60vh;
+    border: 1px groove red;
+    position:relative;
+    overflow: hidden;
+}
+.poke1{
+    width: 25vw;
+    min-width: 80px;
+    max-width: 300px;
+    min-height: 25vh;
+
+    position: absolute;
+    bottom: -50px;
+    z-index: 2;
+}
+.poke2{
+    width: 25vw;
+    min-width: 80px;
+    max-width: 300px;
+    min-height: 25vh;
+    
+    position: absolute;
+    right: 0px;
+}
+
+.botones{
+    width: 90vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    padding: 6px;
+}
+
+.dialogo{
+    width: 55vw;
+    min-height: 65px;
+    border: 1px solid black;
+    position: absolute;
+    bottom: 4px;
+    right: 4px;
+}
+
+.estadistica1{
+    width: 30vw;
+    min-height: 60px;
+    border: 2px solid black;
+    position: absolute;
+    right: 4px;
+    bottom: 90px;
+}
+.estadistica2{
+    width: 30vw;
+    min-height: 60px;
+    border: 2px solid black;
+    position: absolute;
+    right: 200px;
+}
+
+    .ataque1{
+        animation: ataque1 0.7s;
+    }
+
+
+@keyframes ataque1{
+    0%{
+        transform: translate(0px,0px);
+    }
+
+    50%{
+        transform: translate(75vw,-50vh);
+    }
+    100%{
+        transform: translate(0px,0px);
+    }
+}
+
+    .daño{
+        animation: daño 0.7s;
+    }
+
+@keyframes daño{
+    0%{
+        transform: scale(1);
+    }
+
+    50%{
+        transform: scale(0.5);
+    }
+
+    100%{
+        transform: scale(1);
+    }
+}
+
+    .ataque2{
+        animation: ataque2 0.8s;
+    }
+
+@keyframes ataque2{
+    0%{
+        transform: translate(0px,-80vh);
+    }
+    15%{
+        transform: translate(60vw,-80vh);
+    }
+    25%{
+        transform: translate(60vw,-40vh);
+    }
+    50%{
+        transform: translate(60vw,-80vh);
+    }
+    75%{
+        transform: translate(60vw,-40vh);
+    }
+    90%{
+        transform: translate(60vw,-80vh);
+    }
+    92%{
+        transform: translate(0px,-80vh);
+    }
+    100%{
+        transform: translate(0px,0px);
+    }
+}
+    
+    .ataque3{
+        animation: ataque3 0.7s;
+    }
+@keyframes ataque3{
+    0%{
+        transform: translate(0px,0px) rotate(0deg);
+    }
+
+    50%{
+        transform: translate(75vw,-50vh) rotate(1080deg);
+    }
+    100%{
+        transform: translate(0px,0px) rotate(0deg);
+    }
+}
+
+.poke3{
+    width:70px ;
+    min-height: 90px;
+    position: absolute;
+    border: 2px solid purple;
+    border-radius: 30px;
+    bottom: -10vh;
+    left: -50vw;
+    background-color: purple;
+    z-index: 2;
+}
+    .ataque4{
+        animation: ataque4 0.7s;
+    }
+
+@keyframes ataque4{
+    0%{
+        transform: translate(0px,0px);
+    }
+    25%{
+        transform: translate(75vw,-20vh);
+    }
+    50%{
+        transform: translate(105vw,-40vh) scale(1.05);
+    }
+    75%{
+        transform: translate(200vw,-45vh) scale(1.1);
+    }
+    100%{
+        transform: translate(210vw,-50vh) scale(0);
+    }
+}
+.contra1{
+    animation: contraataque1 0.8s;
+}
+
+@keyframes contraataque1{
+    0%{
+        transform: translate(0px,0px);
+    }
+
+    50%{
+        transform: translate(-75vw,50vh);
+    }
+    100%{
+        transform: translate(0px,0px);
+    }
+}
+
+img{
+    width: 90%;
+}
+
+
